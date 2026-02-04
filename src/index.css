@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  background-color: #6a5be2;
+}
+
+.App {
+  width: 500px;
+  background-color: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.test__progress {
+  height: 10px;
+  border-radius: 30px;
+  background-color: rgb(232, 232, 232);
+  margin-bottom: 25px;
+  overflow: hidden;
+}
+
+.progress-inner {
+  height: 100%;
+  border-radius: 30px;
+  background: rgb(18, 231, 48);
+  transition: all 0.3s ease-in-out;
+  background: linear-gradient(90deg, rgba(18, 231, 48, 1) 0%, rgba(0, 212, 255, 1) 100%);
+}
+
+.test__question {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.answer {
+  padding: 15px;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  color: #333;
+  font-size: 18px;
+}
+
+.answer:hover {
+  background-color: rgba(106, 91, 226, 0.1);
+  border-color: #6a5be2;
+}
+
+/* Стили для результата */
+.result {
+  text-align: center;
+  padding: 20px;
+}
+
+.result__img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.result__title {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+.result__btn {
+  font-weight: bold;
+  font-family: 'Nunito', sans-serif;
+  border-radius: 30px;
+  border: 0;
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #6a5be2;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.result__btn:hover {
+  background-color: transparent;
+  border: 2px solid #6a5be2;
+  color: #6a5be2;
+}
